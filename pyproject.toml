@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "seedfile"
+version = "1.0.0"
+description = "A simple, portable bundle format for ML models and their metadata"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []   # zero hard deps — torch/numpy are optional
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+torch = ["torch"]
+numpy = ["numpy"]
+all   = ["torch", "numpy"]
+
+[project.urls]
+Homepage = "https://github.com/ArthGV/SeedFile"
